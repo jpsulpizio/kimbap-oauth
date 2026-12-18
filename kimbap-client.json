@@ -1,0 +1,16 @@
+{
+  "client_id" : "https://jpsulpizio.github.io/kimbap-oauth/kimbap-client.json",
+  "client_name" : "Kimbap AI",
+  "grant_types" : [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "redirect_uris" : [
+    "http://127.0.0.1/callback",
+    "http://[::1]/callback"
+  ],
+  "response_types" : [
+    "code"
+  ],
+  "token_endpoint_auth_method" : "none"
+}
